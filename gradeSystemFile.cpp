@@ -440,7 +440,7 @@ bool IsLoggedIn() {
 	}
 	cout << "\n\t*******************************************************" << endl;
 
-	ifstream read("C:\DSA lab\STudent Gradebook System sample " + username + ".txt");
+	ifstream read("C:\\DSA lab\\STudent Gradebook System sample " + username + ".txt");
 	getline(read, name);
 	getline(read, pass);
 	if (username == name && password == pass)
